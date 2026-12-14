@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Riffs</title>
+<meta name="description" content="Pixel Riffs is a pixel art guitar rhythm game for Android and iPhone.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pixel Riffs">
+<meta property="og:description" content="A pixel art guitar rhythm game for Android and iPhone.">
+<meta property="og:url" content="https://daman-s.github.io/">
+<meta property="og:image" content="https://daman-s.github.io/assets/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @font-face {
+    font-family: "Press Start 2P";
+    src: url("assets/pressstart2p.ttf") format("truetype");
+    font-display: block;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: #000; color: #fff; }
+  body {
+    font-family: "Press Start 2P", monospace;
+    font-size: 16px;
+    line-height: 32px;
+    padding: 64px 24px 48px;
+  }
+  a { color: #21e3cc; text-decoration: none; }
+  a:hover { color: #fff; }
+
+  /* Logo left, hello and badges right, their bottoms on one line; stacked on a phone */
+  .hero { display: flex; justify-content: center; align-items: flex-end; flex-wrap: wrap; gap: 48px 64px; margin-bottom: 96px; }
+  /* The home screen's logo: the guitar, the lit letters over it, at a whole multiple */
+  .logo { position: relative; width: 260px; height: 544px; flex: none; }
+  .logo img { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+  /* Lifted one art pixel: the guitar art's bottom row is black, so on the page it ends 2 px above its box */
+  .side { max-width: 520px; margin-bottom: 2px; }
+  /* The app icon small beside the line, as a store page shows an app's icon beside its name */
+  .intro { display: flex; align-items: center; gap: 24px; margin-bottom: 40px; }
+  .intro h1 { line-height: 0; flex: none; }
+  .icon { width: 144px; height: 144px; border: 4px solid #444; border-radius: 32px; image-rendering: pixelated; box-sizing: content-box; }
+
+  /* Both badges show 56 px of ink; Google's picture carries an empty margin of 41/250 all round */
+  .badges { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .badges img { display: block; }
+  .play img { height: 83px; margin: -13px; }
+  .apple img { height: 56px; }
+
+  .shots { display: flex; justify-content: center; flex-wrap: wrap; gap: 24px; margin-bottom: 96px; }
+  .shots img { width: 216px; height: auto; border: 4px solid #444; }
+
+  .links { display: flex; justify-content: center; flex-wrap: wrap; gap: 16px 48px; }
+
+  @media (max-width: 640px) {
+    body { padding: 40px 16px 32px; }
+    .logo { width: 130px; height: 272px; }
+    .side { text-align: center; margin-bottom: 0; }
+    .intro { flex-direction: column; }
+    .icon { width: 112px; height: 112px; border-radius: 25px; }
+    .badges { justify-content: center; }
+    /* 48 px of ink each, so the two badges fit side by side on a 360 px phone */
+    .play img { height: 71px; margin: -12px; }
+    .apple img { height: 48px; }
+    .shots { gap: 16px; }
+    .shots img { width: calc(50% - 8px); max-width: 216px; }
+  }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <div class="logo">
+      <img src="assets/logo-guitar.png" alt="">
+      <img src="assets/logo-text.png" alt="Pixel Riffs">
+    </div>
+    <div class="side">
+      <div class="intro">
+        <h1><img class="icon" src="assets/icon.png" alt="Pixel Riffs"></h1>
+        <p>Sup it's Daman. I made Pixel Riffs, check it out!</p>
+      </div>
+      <div class="badges">
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.pixelriffs">
+          <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+        </a>
+        <a class="apple" href="https://apps.apple.com/us/app/pixel-riffs/id6839849265">
+          <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="shots">
+    <img src="assets/shredder.png" alt="Shredder gameplay">
+    <img src="assets/song-options.png" alt="Song Options">
+    <img src="assets/classic.png" alt="Classic gameplay">
+    <img src="assets/results.png" alt="Results screen">
+  </section>
+
+  <section class="links">
+    <a href="mailto:pixelriffs.dev@gmail.com">EMAIL</a>
+    <a href="https://discord.gg/RqYnDyjG7s">DISCORD</a>
+    <a href="https://x.com/pixelriffsdev">X</a>
+    <a href="https://gist.github.com/Daman-S/76ea5c0fdda22633b0c64eed2f8808cf">PRIVACY POLICY</a>
+  </section>
+
+</body>
+</html>
