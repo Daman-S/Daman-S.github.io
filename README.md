@@ -1,5 +1,5 @@
 <p>Sup it's Daman. I made Pixel Riffs, check it out!<br>
-<a href="https://play.google.com/store/apps/details?id=com.pixelriffs">Google Play Store</a></p>
+<a href="https://play.google.com/store/apps/details?id=com.pixelriffs">Google Play Store</a>
 <a href="https://apps.apple.com/us/app/pixel-riffs/id6839849265">Apple App Store</a></p>
 
 <p>Contact: <a href="mailto:pixelriffs.dev@gmail.com">pixelriffs.dev@gmail.com</a><br>
